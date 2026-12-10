@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Finisher: keep the note polite on the surface, cutting underneath.
 const note =
   "Please don't worry — the soil has pulled away from my pot to make room for the three weeks you forgot, and I remember every inch.";
 
